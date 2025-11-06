@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyBite Restaurant | Delicious Taste, Every Bite</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo"><i class="fas fa-utensils"></i> TastyBite</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =============================================== -->
+    <!-- CAROUSEL SECTION - REPLACES THE HERO SECTION -->
+    <!-- =============================================== -->
+    <section class="carousel" id="home">
+        <div class="carousel-title">
+            TastyBite Specials!
+        </div>
+        <div class="carousel-images">
+            <div class="item" style="--i: 1;">
+                <img src="./img/carousel pizza img.avif" alt="Pizza">
+            </div>
+            <div class="item" style="--i: 2;">
+                <img src="./img/crselburger img.jpeg" alt="Burger">
+            </div>
+            <div class="item" style="--i: 3;">
+                <img src="./img/crsel pasta img.avif" alt="Pasta">
+            </div>
+            <div class="item" style="--i: 4;">
+                <img src="./img/crsel desert img.avif" alt="Dessert">
+            </div>
+            <div class="item" style="--i: 5;">
+                <img src="./img/crosel salad img.avif" alt="Salad">
+            </div>
+            <div class="item" style="--i: 6;">
+                <img src="./img/carousel pen cake img.avif" alt="Pancakes">
+            </div>
+        </div>
+        <div class="carousel-content">
+            <div class="item active">
+                <h1>Wood-Fired Pizza</h1>
+
+                <button>Order Now</button>
+            </div>
+            <div class="item">
+                <h1>Gourmet Burger</h1>
+
+                <button>Order Now</button>
+            </div>
+            <div class="item">
+                <h1>Handmade Pasta</h1>
+
+                <button>Order Now</button>
+            </div>
+            <div class="item">
+                <h1>Decadent Desserts</h1>
+
+                <button>Order Now</button>
+            </div>
+            <div class="item">
+                <h1>Fresh Salads</h1>
+
+                <button>Order Now</button>
+            </div>
+            <div class="item">
+                <h1>Breakfast Specials</h1>
+
+                <button>Order Now</button>
+            </div>
+        </div>
+        <button class="carousel-nav prev"><
+        </button>
+                <button class="carousel-nav next">></button>
+    </section>
+    <!-- =============================================== -->
+    <!-- END OF CAROUSEL SECTION -->
+    <!-- =============================================== -->
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Story</h2>
+                <p>Discover the passion and dedication behind our culinary creations</p>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="./img/about sec img.avif" alt="Restaurant Interior">
+                </div>
+                <div class="about-text">
+                    <h3>Welcome to TastyBite Restaurant</h3>
+                    <p>Founded in 2010, TastyBite has been serving exceptional cuisine to food lovers for over a decade.
+                        Our journey began with a simple mission: to create memorable dining experiences through
+                        innovative dishes and impeccable service.</p>
+                    <p>We source our ingredients from local farmers and suppliers who share our commitment to quality
+                        and sustainability. Our chefs combine traditional techniques with modern creativity to deliver
+                        flavors that surprise and delight.</p>
+                    <p>At TastyBite, we believe that great food brings people together. Whether you're celebrating a
+                        special occasion or enjoying a casual meal, we're dedicated to making your experience
+                        exceptional.</p>
+                    <a href="#contact" class="btn btn-secondary">Visit Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+                <p>Explore our carefully crafted selection of dishes</p>
+            </div>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="mains">Main Course</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Menu items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Gallery</h2>
+                <p>Take a visual journey through our culinary creations</p>
+            </div>
+            <div class="gallery-container">
+                <!-- Gallery items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear from you. Reserve a table or send us a message</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Your Phone" id="phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message" id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Our Location</h4>
+                            <p>123 Gourmet Avenue, Food District, FD 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone Number</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Address</h4>
+                            <p>info@tastybite.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Sunday: 11:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <span style="margin-left: 10px;"><a href="https://www.google.com/maps?q=Pakistan&output=embed">Google Maps Integration</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo"><i class="fas fa-utensils"></i> TastyBite</div>
+                    <p>Delivering exceptional dining experiences since 2010. Our passion for food and service is
+                        reflected in every dish we create.</p>
+                    <div class="social-links">
+                        <a
+                            href="https://r.search.yahoo.com/_ylt=AwrO6zRXzQxpGgQDy7NXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1763656279/RO=10/RU=https%3a%2f%2fwww.facebook.com%2f/RK=2/RS=JwVORZ52dvIzPmycnNk_C9YZRVc-"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://r.search.yahoo.com/_ylt=AwrgxT2KzQxp_GsCA4FXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1763656331/RO=10/RU=https%3a%2f%2fwww.x.com%2f/RK=2/RS=8p8PFCdHJUUPQD.KpKtR45WciOI-"><i class="fab fa-twitter"></i></a>
+                        <a href="https://r.search.yahoo.com/_ylt=Awr48zaszQxpzcsCq2VXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1763656364/RO=10/RU=https%3a%2f%2fwww.instagram.com%2f/RK=2/RS=0mYN_gmF0Ouby0xp1jg898vqfT4-"><i class="fab fa-instagram"></i></a>
+                        <a href="https://r.search.yahoo.com/_ylt=Awr9zJzKzQxp0mcDi5RXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1763656394/RO=10/RU=https%3a%2f%2fwww.pinterest.com%2f/RK=2/RS=BEXEf3tHc2eZ0XwiSkerq6_ikKU-"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Gourmet Avenue, Food District</p>
+                    <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@tastybite.com</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sun: 11:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 TastyBite Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scpt.js"></script>
+</body>
+
+</html>
